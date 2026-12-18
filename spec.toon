@@ -1,0 +1,31 @@
+schema: toon/1.0
+org: ouba-studio
+apex: https://ouba-studio.github.io/
+product: https://www.ouba.art/
+updated: 2026-12-18
+wikidata: https://www.wikidata.org/wiki/Q140090475
+
+live_tools[16]{slug,url}:
+  chat-export-viewer,https://www.ouba.art/tools/chat-export-viewer
+  character-card-token-validator,https://www.ouba.art/tools/character-card-token-validator
+  lorebook-trigger-debugger,https://www.ouba.art/tools/lorebook-trigger-debugger
+  ai-roleplay-api-cost-calculator,https://www.ouba.art/tools/ai-roleplay-api-cost-calculator
+  ai-slop-checker,https://www.ouba.art/tools/ai-slop-checker
+  ao3-search-filter-builder,https://www.ouba.art/tools/ao3-search-filter-builder
+  benchmark-explorer,https://www.ouba.art/tools/benchmark-explorer
+  book-hangover-matcher,https://www.ouba.art/tools/book-hangover-matcher
+  branching-story-complexity-calculator,https://www.ouba.art/tools/branching-story-complexity-calculator
+  choice-app-diamond-cost-calculator,https://www.ouba.art/tools/choice-app-diamond-cost-calculator
+  kindle-plus-break-even-calculator,https://www.ouba.art/tools/kindle-plus-break-even-calculator
+  otome-gacha-pity-cost-calculator,https://www.ouba.art/tools/otome-gacha-pity-cost-calculator
+  otome-storage-size-database,https://www.ouba.art/tools/otome-storage-size-database
+  reading-app-coin-cost-calculator,https://www.ouba.art/tools/reading-app-coin-cost-calculator
+  romance-spice-card-maker,https://www.ouba.art/tools/romance-spice-card-maker
+  romance-trope-quiz,https://www.ouba.art/tools/romance-trope-quiz
+
+benchmarks_and_dois[5]{artifact,url}:
+  benchmark-dataset-dataverse,https://doi.org/10.7910/DVN/YEBHQR
+  benchmark-dataset-zenodo,https://doi.org/10.5281/zenodo.24511974
+  benchmark-deck-zenodo,https://doi.org/10.5281/zenodo.24511982
+  colab-state-drift,https://colab.research.google.com/github/ouba-studio/ai-story-apps-benchmark-2026/blob/main/notebooks/state_drift_analysis_notebook.ipynb
+  colab-cai-zip-unlocker,https://colab.research.google.com/github/ouba-studio/cai-export-zip-unlocker/blob/main/cai-export-zip-unlocker.ipynb

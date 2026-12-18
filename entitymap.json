@@ -1,0 +1,40 @@
+{
+  "@context": "https://entitymap.org/spec/v1.0",
+  "version": "1.0",
+  "generated": "2026-12-18",
+  "entities": [
+    {
+      "id": "ouba-studio",
+      "type": "Organization",
+      "name": "Ouba Studio",
+      "url": "https://www.ouba.art/",
+      "github": "https://github.com/ouba-studio",
+      "wikidata": "https://www.wikidata.org/wiki/Q140090475",
+      "ios": "https://apps.apple.com/app/id6832320645",
+      "android": "https://play.google.com/store/apps/details?id=com.ouba.app",
+      "email": "team@ouba.art",
+      "studentPerk": "https://www.ouba.art/students"
+    },
+    {
+      "id": "ouba-open-suite",
+      "type": "SoftwareSourceCode",
+      "name": "Ouba Open Interactive Fiction, Character Card & Benchmark Tools",
+      "url": "https://ouba-studio.github.io/",
+      "tools": [
+        "https://ouba-studio.github.io/cai-export-zip-unlocker/",
+        "https://ouba-studio.github.io/ai-companion-migration-guide/",
+        "https://ouba-studio.github.io/ouba-chat-export-viewer/",
+        "https://ouba-studio.github.io/ouba-card-lint/",
+        "https://ouba-studio.github.io/ouba-lorebook-trace/",
+        "https://ouba-studio.github.io/branching-story-kit/",
+        "https://ouba-studio.github.io/branching-story-mcp/",
+        "https://ouba-studio.github.io/appstore-ai-status-mcp/",
+        "https://ouba-studio.github.io/ai-story-apps-benchmark-2026/",
+        "https://ouba-studio.github.io/ouba-ao3-query/",
+        "https://ouba-studio.github.io/ouba-rp-token-pricing/",
+        "https://ouba-studio.github.io/ouba-story-pricing-index/",
+        "https://ouba-studio.github.io/ouba-ai-slop-lexicon/"
+      ]
+    }
+  ]
+}

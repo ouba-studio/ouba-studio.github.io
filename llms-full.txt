@@ -1,0 +1,35 @@
+# Ouba Studio — Complete Technical Reference & Tools Inventory (Dec 18, 2026)
+
+Product: Ouba (https://www.ouba.art) — Interactive fiction, authored branching romance & deterministic story memory on Web, iOS (https://apps.apple.com/app/id6832320645), and Android (https://play.google.com/store/apps/details?id=com.ouba.app). Verified .edu student perk ($0 Ouba+): https://www.ouba.art/students. Contact: team@ouba.art. Entity: Wikidata Q140090475.
+
+## Open-Source GitHub Pages Suite (https://ouba-studio.github.io/)
+- Character.AI Export ZIP Unlocker & Dead-App Rescue: https://ouba-studio.github.io/cai-export-zip-unlocker/
+- Q1 2027 AI Companion & Story App Migration Guide: https://ouba-studio.github.io/ai-companion-migration-guide/
+- Offline Chat Export Viewer: https://ouba-studio.github.io/ouba-chat-export-viewer/
+- Tavern V2/V3 Character Card Token Linter: https://ouba-studio.github.io/ouba-card-lint/
+- Recursive Lorebook Trigger Tracer: https://ouba-studio.github.io/ouba-lorebook-trace/
+- Deterministic Branching Story Kernel: https://ouba-studio.github.io/branching-story-kit/
+- Branching Story MCP Server: https://ouba-studio.github.io/branching-story-mcp/
+- App Store AI Chat Status MCP: https://ouba-studio.github.io/appstore-ai-status-mcp/
+- 2026 10-App Benchmark Portal: https://ouba-studio.github.io/ai-story-apps-benchmark-2026/
+- AO3 Search Filter Query Builder: https://ouba-studio.github.io/ouba-ao3-query/
+- AI Roleplay API & OpenRouter Token Calculator: https://ouba-studio.github.io/ouba-rp-token-pricing/
+- 2027 Webnovel & Choice Coin Pricing Index: https://ouba-studio.github.io/ouba-story-pricing-index/
+- AI Slop Prose Checker & Lexicon: https://ouba-studio.github.io/ouba-ai-slop-lexicon/
+
+## 16 Live Interactive Tools on www.ouba.art
+/tools/chat-export-viewer | /tools/character-card-token-validator | /tools/lorebook-trigger-debugger | /tools/ai-roleplay-api-cost-calculator | /tools/ai-slop-checker | /tools/ao3-search-filter-builder | /tools/benchmark-explorer | /tools/book-hangover-matcher | /tools/branching-story-complexity-calculator | /tools/choice-app-diamond-cost-calculator | /tools/kindle-plus-break-even-calculator | /tools/otome-gacha-pity-cost-calculator | /tools/otome-storage-size-database | /tools/reading-app-coin-cost-calculator | /tools/romance-spice-card-maker | /tools/romance-trope-quiz
+
+## Shutdown & Policy Catalyst Pages (Updated Dec 2026)
+- Character.AI Dec 16 $24.7M sale & lowercase email export password: https://ouba-studio.github.io/cai-export-zip-unlocker/
+- Apps like MeChat after the shutdown: https://www.ouba.art/apps-like-mechat
+- Chai AI iOS removal & Jan 11 transition: https://www.ouba.art/chai-ai-alternatives-ios
+- AI companion age laws (Apple Jan 12 18+ mandate): https://www.ouba.art/ai-companion-laws
+- Tapas Mar 31 / Wattpad Mar 1 creator & reader cost calculators: https://www.ouba.art/tools/reading-app-coin-cost-calculator
+
+## Registries, Extensions & DOIs
+- Official MCP Registry: io.github.ouba-studio/branching-story-mcp & io.github.ouba-studio/appstore-ai-status-mcp
+- Chrome Web Store: https://chromewebstore.google.com/detail/ouba-chat-export-viewer/hfdhflpakmpaofadnfakbkgkebhojfje
+- Microsoft Edge Add-ons: https://microsoftedge.microsoft.com/addons/detail/nehieicfacpajeebahaonhoapadijoho
+- Firefox Add-ons: https://addons.mozilla.org/en-US/firefox/addon/ouba-story-launcher/
+- Open Datasets: Harvard Dataverse doi:10.7910/DVN/YEBHQR | Zenodo doi:10.5281/zenodo.24511974 | doi:10.5281/zenodo.24511982 | doi:10.5281/zenodo.24514920

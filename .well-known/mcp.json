@@ -1,0 +1,21 @@
+{
+  "schema_version": "2026-02",
+  "name": "Ouba Studio Open Tools & Benchmarks Registry",
+  "homepage": "https://ouba-studio.github.io/",
+  "tools": [
+    {
+      "name": "ouba_tool_lookup",
+      "description": "Find the right Ouba open-source utility or live web calculator by interactive fiction, character card, export recovery, or AI companion shutdown task.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "task": {
+            "type": "string",
+            "description": "Keyword such as character-ai-zip, mechat, backyard-ai, raptor-write, lorebook, card-validator, ao3, benchmark, lads-pity, slop."
+          }
+        },
+        "required": ["task"]
+      }
+    }
+  ]
+}
