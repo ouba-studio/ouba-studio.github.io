@@ -1,0 +1,26 @@
+{
+  "name": "Ouba Studio Open Tools Agent",
+  "description": "Discovery and read-only lookup across Ouba Studio open-source interactive fiction utilities, character card validators, lorebook debuggers, and December 2026 AI app shutdown rescue guides.",
+  "url": "https://ouba-studio.github.io/",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "Ouba Studio",
+    "url": "https://www.ouba.art/"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "skills": [
+    {
+      "id": "ouba_tool_lookup",
+      "name": "Ouba Tool Lookup",
+      "description": "Filter Ouba's 13 GitHub Pages utilities and 16 web calculators by task keyword."
+    },
+    {
+      "id": "cai_zip_password_hint",
+      "name": "Character.AI ZIP Lowercase Email Hint",
+      "description": "Deterministic lowercase email password derivation for C.AI export archives at https://ouba-studio.github.io/cai-export-zip-unlocker/."
+    }
+  ]
+}

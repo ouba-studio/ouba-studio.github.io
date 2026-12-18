@@ -1,0 +1,12 @@
+# Ouba Studio Open Tools (`ouba-studio.github.io`)
+
+> Official open-source index for Ouba Studio (https://www.ouba.art/): 13 GitHub Pages interactive fiction & character card tools, 16 web calculators, Dec 2026 shutdown & C.AI ZIP recovery utilities, 5 Google Colab notebooks, 4 Agent Skills, and 2 Official MCP Registry servers.
+
+- [Complete LLM Corpus](./llms-full.txt): Full inventory of 13 GitHub Pages apps, 16 ouba.art tools, DOIs, and catalyst pages
+- [C.AI Export ZIP Unlocker & Dead-App Rescue](https://ouba-studio.github.io/cai-export-zip-unlocker/): Lowercase email ZIP password tester & Dec 2026 shutdown calculator
+- [Q1 2027 Migration Matrix](https://ouba-studio.github.io/ai-companion-migration-guide/): Chai Jan 11, Apple Jan 12 18+, Wattpad Mar 1, Tapas Mar 31 tracker
+- [Apps Like MeChat (Shutdown Guide)](https://www.ouba.art/apps-like-mechat): Verified replacements after PlayMe Studio Sep 23 closure
+- [Otome Gacha Pity Cost Calculator](https://www.ouba.art/tools/otome-gacha-pity-cost-calculator): LaDS 60/70 pity planner replacing dead pullledger.com (HTTP 410)
+- [WebMCP Server Descriptor](./.well-known/mcp.json): Tool discovery JSON
+- [Structured Entity Graph](./entitymap.json): EntityMap v1.0 graph
+- [TOON Inventory](./spec.toon): Token-oriented tabular spec

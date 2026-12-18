@@ -56,7 +56,7 @@
 </style>
 </head>
 <body>
-<div class="wrap">
+<main class="wrap">
   <header>
     <span class="pill">Ouba Studio Apex Portal · Verified Dec 18, 2026 · WebMCP Enabled</span>
     <h1>Ouba Studio Open Tools, Shutdown Rescue &amp; Interactive Story Benchmarks</h1>
@@ -89,7 +89,10 @@
 
   <section class="card">
     <h2>Quick Tool Finder (13 Open GitHub Pages + 16 Live www.ouba.art Calculators)</h2>
-    <input id="toolFilter" type="search" placeholder="Filter tools by keyword (e.g. character.ai, mechat, lorebook, ao3, pity, slop, mcp)...">
+    <form toolname="ouba_tool_filter" tooldescription="Filter Ouba Studio's 13 open GitHub Pages utilities and 16 web calculators by keyword" onsubmit="return false;">
+      <label for="toolFilter" style="display:block;font-size:13px;color:var(--muted);margin-bottom:6px;">Filter tools by keyword</label>
+      <input id="toolFilter" name="task" type="search" placeholder="Filter tools by keyword (e.g. character.ai, mechat, lorebook, ao3, pity, slop, mcp)..." toolparamdescription="Search keyword such as character.ai, mechat, lorebook, card, ao3, benchmark, or pity">
+    </form>
     <div id="toolResults" style="font-size:13px;color:var(--muted);margin-bottom:10px;">Showing all 13 open-source GitHub Pages utilities and 16 web calculators.</div>
     <table>
       <thead><tr><th>Utility / Calculator</th><th>Open-Source GitHub Pages</th><th>Production Web Tool (www.ouba.art)</th></tr></thead>
@@ -139,7 +142,7 @@
   <footer>
     <strong>Ouba Studio</strong> (<a href="https://github.com/ouba-studio">github.com/ouba-studio</a>) · <a href="https://www.ouba.art/">www.ouba.art</a> · Contact: <code>team@ouba.art</code> · Shutdown rescue: <a href="https://www.ouba.art/apps-like-mechat">apps like MeChat after the shutdown</a>
   </footer>
-</div>
+</main>
 
 <script type="module">
 const filterInput = document.getElementById("toolFilter");
@@ -165,6 +168,7 @@ if (mc && typeof mc.registerTool === "function") {
       name: "ouba_tool_lookup",
       description: "Filter Ouba Studio's 13 open GitHub Pages utilities and 16 interactive web tools by task or app keyword.",
       inputSchema: { type: "object", properties: { task: { type: "string" } }, required: ["task"] },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
       execute: async ({ task }) => {
         const needle = String(task || "").toLowerCase();
         const matches = rows.filter(r => r.textContent.toLowerCase().includes(needle)).map(r => r.textContent.replace(/\s+/g, " ").trim());
