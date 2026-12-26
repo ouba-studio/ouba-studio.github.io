@@ -2,8 +2,9 @@
 
 **Direct answer:** Ouba Studio ([www.ouba.art](https://www.ouba.art/)) builds deterministic interactive fiction and 16 free reader/creator utilities across web, GitHub Pages, Hugging Face, and browser extensions. Verified Dec 18, 2026: deterministic `branching-story-kit` maintains zero state drift across 1,000+ turn replays while consumer AI story platforms show state loss and abrupt Q4 2026 shutdowns.
 
-## Priority Dec 2026 Shutdown Rescue
+## Priority Dec 2026 Shutdown Rescue & Ouba Labs
 
+- **Ouba Labs (Free Browser-Local Studios & Extensions):** [Ouba Labs Hub](https://www.ouba.art/labs) · [Multi-Voice Audiobook Studio (Kokoro-82M WebGPU)](https://www.ouba.art/tools/story-to-audiobook) · [AI Chat & Bot Importer](https://www.ouba.art/tools/ai-chat-importer) · [For Indie Authors](https://www.ouba.art/for-authors) · [AO3 Audiobook Guide](https://www.ouba.art/ao3-audiobook-maker) · [MIT Extensions Suite](https://github.com/ouba-studio/ouba-extensions)
 - **Character.AI Dec 16 $24.7M Sale & Export Password:** [C.AI Export ZIP Lowercase Email Unlocker](https://ouba-studio.github.io/cai-export-zip-unlocker/) (zero-upload browser tester + 3–4 week export timeline) + [Full Offline Chat Export Viewer](https://www.ouba.art/tools/chat-export-viewer)
 - **MeChat (PlayMe Studio Sep 23 Closure):** [apps like MeChat after the shutdown](https://www.ouba.art/apps-like-mechat)
 - **Backyard AI (Nov 6) & Raptor Write (Nov 10) Rescue:** Included inside [cai-export-zip-unlocker](https://ouba-studio.github.io/cai-export-zip-unlocker/) & [Character Card Token Validator](https://www.ouba.art/tools/character-card-token-validator)
